@@ -1,0 +1,50 @@
+header{
+  background: white;
+  width: 100%;
+  padding: 0 1rem 0 1rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+
+.logo{
+  display: flex;
+  align-items: center;
+}
+
+.more{
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search{
+  border: 1px solid #d68100;
+  outline: none;
+  padding: 5px;
+  border-radius: 5px;
+  transition: 50ms;
+  margin: 1px;
+}
+
+.search:focus{
+  border: 2px solid #d68100;
+  margin: 0px;
+}
+
+.AuthBtn{
+  height: 27.5px;
+}
+
+.basket{
+  cursor: pointer;
+  transition: 300ms;
+}
+
+:hover.basket{
+  scale: 1.1;
+}

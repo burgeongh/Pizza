@@ -1,0 +1,167 @@
+.BasketPage{
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  min-height: 100vh;
+  background: white;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.basketHeader{
+  background: #f7d5a2;
+  border-radius: 10px;
+  padding: 5px 30px 5px 30px;
+  width: 320px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.leftCont{
+  display: flex;
+}
+
+.rightCont{
+  cursor: pointer;
+  transition: 300ms;
+}
+
+:hover.rightCont{
+    transform: scale(1.1);
+}
+
+.basketMain{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.orderList{
+  width: 360px;
+  height: 520px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f7d5a2;
+  gap: 1rem;
+  /* border: 1px solid #d68100; */
+  box-shadow: 0 0 10px #ff9a0240;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.order{
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.306);
+  padding: 10px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.orderFooter{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.orderAmount{
+  border: 1px solid;
+  border: 1px solid #d68100;
+  outline: none;
+  border-radius: 5px;
+  width: 100px;
+}
+
+.removeBtn{
+  background: rgb(219, 81, 81);
+}
+
+.addBtn{
+  font-size: 1.1rem;
+  background: rgb(66, 198, 66);
+}
+
+
+.confirmPurchase{
+  width: 360px;
+  height: 520px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding: 15px;
+  background: #f7d5a2;
+  box-shadow: 0 0 10px #ff9a0240;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.orderTable {
+  
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.tableHeader, .tableRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  background: #fff3df;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.tableHeader {
+  background: #ffb84d;
+  color: white;
+  font-weight: bold;
+}
+
+.title{
+  font-size: 1.3rem;
+  color: #d68100;
+}
+
+
+.basketFooter{
+  background: #f7d5a2;
+  display: flex;
+  border-radius: 10px;
+  padding: 5px 30px 5px 30px;
+  width: 320px;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  gap: 10px;
+}
+
+.confirmBtn{
+  background: rgb(66, 198, 66);
+  font-size: 1.2rem;
+}
+
+
+.special{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffb84d;
+  color: white;
+  border-radius: 5px;
+  width: 100px;
+  height: 32px;
+  margin: 0;
+}

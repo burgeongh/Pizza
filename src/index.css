@@ -1,0 +1,60 @@
+.icon{
+  height: 3rem;
+}
+
+body{
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  background-color: #ffa621;
+}
+
+.details{
+  color: #d68100;
+}
+
+.price{
+  background: #ff9900;
+  padding: 5px 10px 5px 10px;
+  border-radius: 5px;
+  color: white;
+
+}
+
+button{
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  background: linear-gradient(135deg, #ff4e50, #ffd500);
+  padding: 5px 20px 5px 20px;
+  transition: 400ms;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 78, 80, 0.5);
+}
+
+p{
+  text-align: center;
+}
+
+img{
+  width: 100%;
+}
+
+h1{
+  margin: 0;
+  color: #d68100;
+}
+
+input{
+  color: #d68100;
+}
+
+h3{
+  margin: 0;
+  color: #975b00;
+}
